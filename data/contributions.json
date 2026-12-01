@@ -1,22 +1,22 @@
 {
   "username": "BurgyDev",
-  "generated_at": "2026-11-30T16:55:31Z",
+  "generated_at": "2026-12-01T23:53:06Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "total_contributions": 1471,
-  "active_days": 200,
-  "avg_per_active_day": 7.4,
+  "total_contributions": 1479,
+  "active_days": 202,
+  "avg_per_active_day": 7.3,
   "current_streak": {
-    "length": 39,
+    "length": 41,
     "start": "2026-10-22",
-    "end": "2026-11-29"
+    "end": "2026-12-01"
   },
   "longest_streak": {
-    "length": 39,
+    "length": 41,
     "start": "2026-10-22",
-    "end": "2026-11-29"
+    "end": "2026-12-01"
   },
   "best_day": {
     "date": "2026-05-29",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 158
+      "total": 159
+    },
+    {
+      "month": "2026-12",
+      "total": 7
     }
   ],
   "days": [
@@ -1904,8 +1908,13 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 7,
+      "level": 1
     }
   ]
 }
